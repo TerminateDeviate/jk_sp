@@ -1,0 +1,15 @@
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\bin\Debug\net8.0-windows\MovingObjectClient.exe
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\bin\Debug\net8.0-windows\MovingObjectClient.deps.json
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\bin\Debug\net8.0-windows\MovingObjectClient.runtimeconfig.json
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\bin\Debug\net8.0-windows\MovingObjectClient.dll
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\bin\Debug\net8.0-windows\MovingObjectClient.pdb
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\obj\Debug\net8.0-windows\MovingObjectClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\obj\Debug\net8.0-windows\MovingObjectClient.AssemblyInfoInputs.cache
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\obj\Debug\net8.0-windows\MovingObjectClient.AssemblyInfo.cs
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\obj\Debug\net8.0-windows\MovingObjectClient.csproj.CoreCompileInputs.cache
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\obj\Debug\net8.0-windows\MovingObjectClient.sourcelink.json
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\obj\Debug\net8.0-windows\MovingObjectClient.dll
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\obj\Debug\net8.0-windows\refint\MovingObjectClient.dll
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\obj\Debug\net8.0-windows\MovingObjectClient.pdb
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\obj\Debug\net8.0-windows\MovingObjectClient.genruntimeconfig.cache
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectClient\obj\Debug\net8.0-windows\ref\MovingObjectClient.dll

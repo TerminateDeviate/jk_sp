@@ -1,0 +1,15 @@
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\bin\Debug\net7.0\MovingObjectServer.exe
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\bin\Debug\net7.0\MovingObjectServer.deps.json
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\bin\Debug\net7.0\MovingObjectServer.runtimeconfig.json
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\bin\Debug\net7.0\MovingObjectServer.dll
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\bin\Debug\net7.0\MovingObjectServer.pdb
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\obj\Debug\net7.0\MovingObjectServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\obj\Debug\net7.0\MovingObjectServer.AssemblyInfoInputs.cache
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\obj\Debug\net7.0\MovingObjectServer.AssemblyInfo.cs
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\obj\Debug\net7.0\MovingObjectServer.csproj.CoreCompileInputs.cache
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\obj\Debug\net7.0\MovingObjectServer.sourcelink.json
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\obj\Debug\net7.0\MovingObjectServer.dll
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\obj\Debug\net7.0\refint\MovingObjectServer.dll
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\obj\Debug\net7.0\MovingObjectServer.pdb
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\obj\Debug\net7.0\MovingObjectServer.genruntimeconfig.cache
+C:\Users\user\Stuff\Coding\DOTNET\NetworkProgramming\MovingObjectServer\obj\Debug\net7.0\ref\MovingObjectServer.dll
